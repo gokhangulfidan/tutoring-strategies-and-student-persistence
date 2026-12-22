@@ -1,0 +1,54 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# IDE settings
+.vscode/
+.idea/
+
+# Credentials and environment variables
+.env
+.env.*
+*.pem
+*.key
+
+# Research datasets
+*.csv
+*.tsv
+*.xlsx
+*.xls
+*.parquet
+*.jsonl
+*.pkl
+*.pickle
+*.npy
+*.npz
+*.h5
+data/
+datasets/
+
+# Model weights and checkpoints
+*.pt
+*.pth
+*.safetensors
+*.ckpt
+*.bin
+checkpoint-*/
+checkpoints/
+
+# Training outputs
+outputs/
+logs/
+runs/
+wandb/
+*.log
+
+# Compressed files
+*.zip
+*.tar.gz
