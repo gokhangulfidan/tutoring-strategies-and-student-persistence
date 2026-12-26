@@ -10,7 +10,7 @@ The five strategy columns used throughout are `cognitive_scaffolding`, `affectiv
 
 ## Requirements
 
-- Python [version]
+- Python 3.11
 - `pip install -r requirements.txt`
 - A CUDA GPU with bfloat16 support for data generation, transformer and Llama training, and forum scoring. The classical models run on CPU.
 - The Llama models (`meta-llama/Llama-3.1-8B-Instruct` and `meta-llama/Llama-3.2-3B`) are gated. Accept Meta's license on Hugging Face and download them to the local cache first; the scripts load all models with `local_files_only=True` and do not contact external services.
